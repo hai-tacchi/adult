@@ -1,0 +1,42 @@
+{
+  "rankings": [
+    {
+      "category": "FANZA GUIDE",
+      "title": "FANZAで作品を探す方法",
+      "description": "動画・同人・電子書籍など、カテゴリごとの探し方と購入前の確認項目。",
+      "url": "/articles/fanza-guide.html"
+    },
+    {
+      "category": "DLsite GUIDE",
+      "title": "DLsiteで作品を探す方法",
+      "description": "音声・ASMR・CG・ゲームなど、作品形式別の選び方。",
+      "url": "/articles/dlsite-guide.html"
+    },
+    {
+      "category": "CROSS PLATFORM",
+      "title": "FANZAとDLsiteの使い分け",
+      "description": "同じ作品が両方にある場合の比較ポイントと、購入先の選び方。",
+      "url": "/services.html"
+    }
+  ],
+  "reviews": [
+    {
+      "category": "COMPARISON",
+      "title": "FANZAとDLsiteの違いを比較",
+      "description": "取扱ジャンル・検索・購入条件・アフィリエイト制度を整理。",
+      "url": "/articles/platform-comparison.html"
+    },
+    {
+      "category": "HOW TO CHOOSE",
+      "title": "購入前に確認したい7つの項目",
+      "description": "価格、作品形式、対応環境、サンプル、販売元などの確認方法。",
+      "url": "/articles/buying-checklist.html"
+    },
+    {
+      "category": "EDITORIAL POLICY",
+      "title": "LUXE ADULTの評価・ランキング基準",
+      "description": "広告の有無と評価を分け、読者に役立つ比較を行うための方針。",
+      "url": "/advertising.html"
+    }
+  ]
+}
